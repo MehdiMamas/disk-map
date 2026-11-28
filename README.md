@@ -4,6 +4,8 @@
 
 # Disk Map
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/disk-map/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/disk-map)
+
 ![Disk Map treemap and sorted list, drilling into Library and Projects (sample data)](docs/images/demo.gif)
 
 A fast treemap and sorted list of any folder, with known space hogs tagged.
