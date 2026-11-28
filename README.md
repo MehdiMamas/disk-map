@@ -4,7 +4,7 @@
 
 # Disk Map
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/disk-map/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/disk-map)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/disk-map/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/disk-map) [![codecov](https://codecov.io/gh/MehdiMamas/disk-map/graph/badge.svg)](https://codecov.io/gh/MehdiMamas/disk-map) [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17255/badge)](https://www.bestpractices.dev/projects/17255)
 
 ![Disk Map treemap and sorted list, drilling into Library and Projects (sample data)](docs/images/demo.gif)
 
