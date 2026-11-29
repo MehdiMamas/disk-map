@@ -29,6 +29,7 @@ CI runs the same commands on Windows and macOS for every pull request.
 
 - Keep each pull request to one change, and describe what it changes and why.
 - Add or update a test when you change the scanner or the hog rules (`src-tauri/src/hogs.rs`).
+- New functionality must come with automated tests in the test suite.
 - After an action such as trashing or rescanning, open views should update in place.
 - Scans stay local: do not add network calls other than the update check.
 
