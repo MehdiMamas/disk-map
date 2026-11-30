@@ -157,7 +157,7 @@ pub fn scan_dir(root: &Path, opts: &Options, mut progress: impl FnMut(Progress))
             }
         };
         let path = entry.path();
-        if let Some(err) = &entry.read_children_error {
+        if let Some(err) = entry.read_children.as_ref().and_then(|r| r.error()) {
             if let Some(io) = err.io_error() {
                 note_err(&mut out, io, &path);
             } else {
