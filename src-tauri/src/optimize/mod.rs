@@ -1,7 +1,9 @@
 //! The Optimize tab: health checks, suggestions and reversible Windows tweaks.
-//! Nothing here deletes files or kills processes. Tweaks (see tweaks.rs) write only a fixed
-//! list of registry values, service start types and the power plan, and the old value is
-//! saved to an undo journal first. Startup apps use the StartupApproved value Windows itself uses.
+//! Nothing here deletes files. Tweaks (see tweaks.rs) write only a fixed list of registry values,
+//! service start types, the power plan and two boot settings (bcdedit, Gaming profile), and the
+//! old value is saved to an undo journal first. Processes are ended or started only on a click:
+//! "Relaunch Dock and Finder" (killall, macOS) and Uninstall (runs the vendor's uninstaller).
+//! Startup apps use the StartupApproved value Windows itself uses.
 #![allow(dead_code)]
 
 use serde::Serialize;
