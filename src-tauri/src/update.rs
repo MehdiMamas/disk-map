@@ -62,14 +62,15 @@ pub fn build_info(current: &str, rel: &Release, os: &str) -> UpdateInfo {
 }
 
 pub fn fetch_latest() -> Result<Release, String> {
-    let agent = ureq::AgentBuilder::new().timeout(Duration::from_secs(10)).build();
+    let agent: ureq::Agent = ureq::Agent::config_builder().timeout_global(Some(Duration::from_secs(10))).build().into();
     agent
         .get(API_URL)
-        .set("User-Agent", "disk-map-update-check")
-        .set("Accept", "application/vnd.github+json")
+        .header("User-Agent", "disk-map-update-check")
+        .header("Accept", "application/vnd.github+json")
         .call()
         .map_err(|e| e.to_string())?
-        .into_json::<Release>()
+        .body_mut()
+        .read_json::<Release>()
         .map_err(|e| e.to_string())
 }
 
